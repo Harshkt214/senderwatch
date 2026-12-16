@@ -31,7 +31,7 @@
         "detail": "Registration date not available for this TLD."
       }
     },
-    "checkedAt": "2026-12-15T23:13:18.445Z"
+    "checkedAt": "2026-12-16T14:27:43.607Z"
   },
   "tryacme.io": {
     "domain": "tryacme.io",
@@ -65,6 +65,6 @@
         "detail": "Registration date not available for this TLD."
       }
     },
-    "checkedAt": "2026-12-15T23:13:18.416Z"
+    "checkedAt": "2026-12-16T14:27:43.615Z"
   }
 }
